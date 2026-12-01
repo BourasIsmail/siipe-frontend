@@ -54,20 +54,22 @@ export default function LoginPage() {
   return (
     <div className="login-page">
       <div className="login-left">
+        <img className="hero-img" src="/login-hero.webp" alt="Bénévoles d'Entraide Nationale avec des enfants dans un centre d'accueil" />
+        <div className="hero-scrim" />
         <div className="login-brand">
           <div className="brand-logo">
             <img src="/entraide-logo-mark.png" alt="Entraide Nationale" />
           </div>
-          <h1 className="brand-title">Entraide Nationale</h1>
+          <span className="brand-title">Entraide Nationale</span>
         </div>
-        <div className="login-footer-text">
-          <p>{t('AUTH.FOOTER_MOTTO')}</p>
-        </div>
+        <p className="login-footer-text">{t('AUTH.FOOTER_MOTTO')}</p>
       </div>
 
       <div className="login-right">
-        <div className="login-card siipe-card">
+        <div className="login-card">
+          <div className="form-eyebrow">SIIPE</div>
           <h2 className="card-title">{t('AUTH.LOGIN')}</h2>
+          <p className="card-subtitle">Système d'information intégré pour la protection de l'enfance</p>
 
           <form onSubmit={onSubmit}>
             <div className="field">
@@ -125,62 +127,52 @@ export default function LoginPage() {
         .login-left {
           flex: 1;
           position: relative;
-          background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+          overflow: hidden;
           display: flex;
           flex-direction: column;
-          align-items: center;
-          justify-content: center;
+          justify-content: flex-end;
           padding: 48px;
           color: white;
-          overflow: hidden;
         }
-        .login-left::before {
-          content: '';
-          position: absolute;
-          inset: 0;
-          background-image: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.08) 0, transparent 40%),
-                             radial-gradient(circle at 80% 70%, rgba(255,255,255,0.06) 0, transparent 45%);
-          pointer-events: none;
+        .hero-img {
+          position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+        }
+        .hero-scrim {
+          position: absolute; inset: 0;
+          background: linear-gradient(0deg, rgba(16,49,107,0.9) 0%, rgba(16,49,107,0.2) 45%, rgba(16,49,107,0) 65%);
         }
 
-        .login-brand { text-align: center; position: relative; z-index: 1; }
+        .login-brand { display: flex; align-items: center; gap: 10px; position: relative; z-index: 1; }
         .brand-logo {
-          width: 96px; height: 96px;
-          background: rgba(255,255,255,0.92);
-          border: 1px solid rgba(255,255,255,0.25);
-          border-radius: var(--radius-xl);
+          width: 34px; height: 34px;
+          background: white;
+          border-radius: var(--radius-sm);
           display: flex; align-items: center; justify-content: center;
-          margin: 0 auto;
-          box-shadow: 0 12px 32px rgba(0,0,0,0.18);
-          padding: 10px;
+          padding: 4px;
+          flex-shrink: 0;
         }
         .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
         .brand-title {
-          margin-top: 20px;
-          font-size: var(--font-xl);
-          font-weight: 800;
+          font-size: 16px;
+          font-weight: 700;
           color: white;
-          letter-spacing: -0.01em;
         }
 
-        .login-footer-text { position: absolute; bottom: 24px; z-index: 1; }
-        .login-footer-text p { font-size: var(--font-xs); opacity: 0.65; letter-spacing: 0.2px; }
+        .login-footer-text { position: relative; z-index: 1; margin: 10px 0 0; font-size: 13px; color: #e4e9f5; max-width: 420px; line-height: 1.5; }
 
         .login-right {
-          width: 440px;
+          flex: 1;
           display: flex;
           align-items: center;
           justify-content: center;
           padding: 48px 32px;
-          background: var(--color-bg);
+          background: var(--color-white);
         }
 
-        .login-card {
-          width: 100%;
-          border-radius: var(--radius-xl) !important;
-          box-shadow: var(--shadow-lg) !important;
-        }
-        .card-title { font-size: var(--font-xl); font-weight: 700; color: var(--color-text); margin-bottom: var(--space-6); }
+        .login-card { width: 100%; max-width: 380px; }
+        .form-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--color-primary); margin-bottom: 6px; }
+        .card-title { font-size: 22px; font-weight: 700; color: var(--color-text); margin: 0; }
+        .card-subtitle { font-size: 13px; color: var(--color-text-secondary); margin: 6px 0 var(--space-6); }
 
         .input-with-icon {
           display: flex; align-items: center; gap: 8px;

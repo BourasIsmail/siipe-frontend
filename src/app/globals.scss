@@ -6,42 +6,37 @@ button { font-family: inherit; }
 
 body {
   font-family: 'Inter', 'Segoe UI', sans-serif;
-  background-color: #faf8f3;
-  color: #1f2a23;
+  background-color: #f5f6f8;
+  color: #161616;
   -webkit-font-smoothing: antialiased;
 }
 
-// Entraide colors — institutional forest green, warm sand neutrals
+// Entraide colors — institutional navy, cool neutrals ("Institutionnel épuré")
 :root {
-  --color-primary: #1a7a4c;
-  --color-primary-light: #2c8f66;
-  --color-primary-dark: #0e5c38;
-  --color-primary-surface: #e7f3ec;
+  --color-primary: #10316b;
+  --color-primary-light: #2f6fed;
+  --color-primary-dark: #0b2450;
+  --color-primary-surface: #e8edff;
   --color-accent: #b9872f;
   --color-accent-surface: #faf2e2;
-  --color-bg: #faf8f3;
+  --color-bg: #f5f6f8;
   --color-white: #ffffff;
-  --color-surface-2: #f4f1e9;
-  --color-text: #1f2a23;
-  --color-text-secondary: #5c6b61;
-  --color-text-tertiary: #8b968c;
-  --color-border: #e6e1d4;
+  --color-surface-2: #f0f2f5;
+  --color-text: #161616;
+  --color-text-secondary: #374151;
+  --color-text-tertiary: #9aa1ab;
+  --color-border: #dfe3e8;
   --color-danger: #b3443a;
   --color-danger-surface: #fbeceb;
-  --color-success: #1a7a4c;
-  --color-rail-bg: #122218;
-  --color-rail-ink: #aab8ac;
-  --color-rail-ink-dim: #5d6c62;
-  --sidebar-width: 232px;
-  --sidebar-width-collapsed: 64px;
-  --header-height: 60px;
-  --shadow-sm: 0 1px 2px rgba(18, 34, 24, 0.07);
-  --shadow-md: 0 8px 24px rgba(18, 34, 24, 0.10);
-  --shadow-lg: 0 20px 48px rgba(18, 34, 24, 0.16);
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 18px;
-  --radius-xl: 20px;
+  --color-success: #16794f;
+  --header-height: 64px;
+  --shadow-sm: 0 1px 2px rgba(16, 49, 107, 0.06);
+  --shadow-md: 0 8px 24px rgba(16, 49, 107, 0.08);
+  --shadow-lg: 0 20px 48px rgba(16, 49, 107, 0.14);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
   --radius-pill: 999px;
 
   // Spacing scale
@@ -74,8 +69,8 @@ body {
 
 // Typography
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Manrope', 'Inter', sans-serif;
-  font-weight: 800;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
   letter-spacing: -0.01em;
   color: var(--color-text);
 }
@@ -225,7 +220,7 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  font-family: 'Manrope', 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 700;
   color: white;
   flex-shrink: 0;
@@ -344,9 +339,9 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .stat-value {
-    font-family: 'Manrope', 'Inter', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-size: 26px;
-    font-weight: 800;
+    font-weight: 700;
     font-variant-numeric: tabular-nums;
     color: var(--color-text);
     // Keep space-grouped numbers (e.g. "4 250 000") from being visually
